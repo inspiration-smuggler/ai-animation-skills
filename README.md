@@ -22,7 +22,7 @@
 ai-animation-skills/
 ├── SKILL.md        # 融合版技能本体（共同原则 + 两个模块 + 使用流程）
 ├── README.md
-├── LICENSE         # MIT
+├── LICENSE         # CC BY-NC 4.0
 └── references/
     ├── chinese-aesthetic-yangnian-example.md    # 羊年六段全流程示例
     ├── nonsense-animal-series-template.md        # 系列锁定文件模板
@@ -47,8 +47,18 @@ cp -r ai-animation-skills/SKILL.md ai-animation-skills/references <你的技能�
 - 方法只借结构思想，不含任何原片画面、文案与他人角色/桥段；传统工艺元素为公有文化符号，角色形象请使用自有或通用形象，发布时标注 AI 生成。
 - 生成走外部生图/生视频模型，本技能负责结构、提示词与审核流程。
 
-## License
+## 许可
 
-MIT，见 [LICENSE](LICENSE)。
+本仓库采用 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans)（知识共享 署名-非商业性使用 4.0 国际）许可，全文见 [LICENSE](LICENSE)。
+
+- **可以**：下载、学习、个人使用；二次修改后署名分享（须注明作者 inspiration-smuggler 及原仓库链接，并说明所做修改）。
+- **不可以商用**：不得将本仓库内容用于商业目的，包括但不限于付费上架、打包售卖、作为商业产品/服务的组成部分或为其引流获利。商用须事先取得作者书面授权。
+- 个别方法论源自公开项目再原创重写，文内已标注来源与授权边界，请保留标注。
+
+Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). You may download, study, use it for personal purposes, and share adaptations with attribution. **Commercial use is prohibited** — including paid listing, resale, or use in commercial products/services — without prior written permission from the author.
+
+## 更新日志
+
+- **2026-12-27**：许可变更 MIT → CC BY-NC 4.0（可下载使用、署名分享，禁止商用，商用须作者书面授权）。
 
 作者：inspiration-smuggler
